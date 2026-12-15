@@ -1,0 +1,14 @@
+
+.gradle/
+build/
+.idea/
+*.iml
+__pycache__/
+client/*_pb2.py
+client/*_pb2_grpc.py
+.venv/
+venv/
+*.pyc
+.DS_Store
+~$*
+.env
